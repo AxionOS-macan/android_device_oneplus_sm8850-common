@@ -185,7 +185,7 @@ blob_fixups: blob_fixups_user_type = {
             r'\1',
         ),
     'vendor/etc/sensors/hals.conf': blob_fixup()
-        .regex_replace(r'sensors\.qsh\.so', 'sensors.fusionlight.so'),
+        .regex_replace(r'sensors\.qsh\.so', 'sensors.oplus.so'),
 }  # fmt: skip
 
 module = ExtractUtilsModule(
