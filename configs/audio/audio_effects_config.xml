@@ -21,6 +21,7 @@ SPDX-License-Identifier: BSD-3-Clause-Clear
         <library name="gamedap" path="libswgamedapaidl.so"/>
         <!-- DOLBY END -->
         <library name="spatializersw" path="libOplusSpatializerAidl.so"/>
+        <library name="v4a_aidl" path="libv4a_aidl.so"/>
     </libraries>
 
     <effects>
@@ -73,6 +74,7 @@ SPDX-License-Identifier: BSD-3-Clause-Clear
         <effect name="gamedap" library="gamedap" uuid="3783c334-d3a0-4d13-874f-0032e5fb80e2" type="fa81de0e-588b-11ed-9b6a-0242ac120002"/>
         <!-- DOLBY END -->
         <effect name="spatializer" library="spatializersw" uuid="de4d6aaf-4e9d-473d-8168-4ce92d50a637"/>
+        <effect name="v4a_standard_aidl" library="v4a_aidl" uuid="90380da3-8536-4744-a6a3-5731970e640f" type="7261676f-6d75-7369-6364-28e2fd3ac39e"/>
     </effects>
 
     <preprocess>
